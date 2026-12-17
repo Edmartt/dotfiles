@@ -29,9 +29,6 @@ Plug 'ctrlpvim/ctrlp.vim'
 
 "Git show lines
 Plug 'airblade/vim-gitgutter'
-"deepseek
-Plug 'yetone/avante.nvim', { 'branch': 'main', 'do': 'make' }
-"copilot
 
 "Javascript plugins
 
@@ -42,20 +39,6 @@ Plug 'jiangmiao/auto-pairs' "this will auto close ( [ {
 Plug 'uarun/vim-protobuf'
 
 call plug#end()
-
-autocmd! User avante.nvim
-lua << EOF
-require('avante').setup({
-  provider = "ollama",        -- Provider por defecto
-  providers = {
-    ollama = {
-      model = "SyntacticLuster/DeepSeek-Coder-V2-Lite",
-      is_env_set = require("avante.providers.ollama").check_endpoint_alive,
-      },
-    },
-})
-
-EOF
 
 
 "gitgutter every 250 ms, the file is update with the added lines
