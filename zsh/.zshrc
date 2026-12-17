@@ -56,3 +56,7 @@ export VISUAL=nvim
 export EDITOR="$VISUAL"
 
 export PATH="$PATH:/home/$USER/.local/lib/python3.11/site-packages"
+
+# for asking passphrase
+
+export GPG_TTY=$(tty)
