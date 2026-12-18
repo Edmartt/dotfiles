@@ -8,7 +8,7 @@ NODE_VERSION="v26.15.1"   # adjust to the version you use
 NODE_DIR="node-${NODE_VERSION}-linux-x64"
 NODE_URL="https://nodejs.org/dist/${NODE_VERSION}/${NODE_DIR}.tar.gz"
 TS_URL="https://github.com/tree-sitter/tree-sitter/releases/download/v0.26.1/tree-sitter-linux-x64.gz"
-FONT_URL="https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/FiraMono.zip"
+FONT_URL="https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/FiraCode.zip"
 P10K_DIR="$HOME/powerlevel10k"   # must match the source line in your .zshrc
 DOTFILES="$(cd "$(dirname "$0")" && pwd)"   # absolute path of the folder containing this script
 
