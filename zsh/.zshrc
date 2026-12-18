@@ -32,6 +32,15 @@ export PATH=/usr/local/go/bin/:$PATH
 export PATH=/usr/local/go/bin/:$(go env GOPATH)/bin:$PATH
 export GO111MODULE=on
 
+# Load the edit-command-line function lazily (only when first used)
+autoload -Uz edit-command-line
+
+# Register it as a zle widget so it can be bound to a key
+zle -N edit-command-line
+
+# Bind Ctrl+x Ctrl+e to open the current command in $EDITOR (returns to the prompt without running it)
+bindkey '^x^e' edit-command-line
+
 # Autocomplete
 autoload -Uz compinit
 compinit
