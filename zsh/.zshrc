@@ -68,4 +68,4 @@ export PATH="$PATH:/home/$USER/.local/lib/python3.11/site-packages"
 
 # for asking passphrase
 
-export GPG_TTY=$(tty)
+export GPG_TTY=$TTY
