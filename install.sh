@@ -30,7 +30,7 @@ apt_install() {
 echo "==> Base packages"
 apt_install git curl wget unzip stow zsh build-essential cmake \
             ripgrep fd-find fontconfig fonts-noto-color-emoji \
-            golang-go kubectl zsh-autosuggestions
+            golang-go kubectl zsh-autosuggestions zsh-syntax-highlighting
 
 # ---------- Neovim ----------
 # Download the official tarball, extract it to /opt and link the binary into PATH
