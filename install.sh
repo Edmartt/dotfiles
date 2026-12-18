@@ -25,10 +25,12 @@ apt_install() {
 }
 
 # ---------- apt packages ----------
-# Base tools, C compiler (treesitter/coc), search tools, font cache and emoji font
+# Base tools, C compiler and cmake (treesitter/coc/telescope), search tools,
+# font cache, emoji font, Go, kubectl and zsh-autosuggestions
 echo "==> Base packages"
-apt_install git curl wget unzip stow zsh build-essential \
-            ripgrep fd-find fontconfig fonts-noto-color-emoji
+apt_install git curl wget unzip stow zsh build-essential cmake \
+            ripgrep fd-find fontconfig fonts-noto-color-emoji \
+            golang-go kubectl zsh-autosuggestions
 
 # ---------- Neovim ----------
 # Download the official tarball, extract it to /opt and link the binary into PATH
